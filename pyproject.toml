@@ -1,0 +1,8 @@
+[project]
+name = "day10-ticket-api"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = ["fastapi", "uvicorn", "sqlalchemy", "alembic", "pytest", "httpx"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
